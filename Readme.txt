@@ -13,8 +13,7 @@ For User
 Open Your browser put inside browser “http://localhost/carrental”
 
 **************Login Details for user****************************
-Username : rayhan34009@gmail.com
-Password: 1234567890
+register your gamil and create a password for your won thinking
 
 **************For Admin Panel***********************************
 Open Your browser put inside browser “http://localhost/carrental/admin”
